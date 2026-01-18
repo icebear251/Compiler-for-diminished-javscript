@@ -1,0 +1,63 @@
+mov 7 65535;  init fram pointer
+mov 6 65535; init stack pointer
+mov 5 1;  init heap pointer
+mov 0 0;  init 0
+mov 0 0; gen proloogue
+	mov 0 0; incSP gen
+mov 2 1;
+sub 6 6 2;
+blt 5 6 #endCheck0;
+mov 1 66;
+hlt 1;
+#endCheck0: mov 0 0;
+	mov 0 0; while expr gen
+#loop1: mov 0 0;;
+	mov 0 0; nat lit gen
+mov 2 1;
+str 6 0 2;
+	mov 0 0; incSP gen
+mov 2 1;
+sub 6 6 2;
+blt 5 6 #endCheck2;
+mov 1 66;
+hlt 1;
+#endCheck2: mov 0 0;
+str 1 1 6;
+beq 1 0 #loopExit1;
+	mov 0 0; nat lit gen
+mov 2 0;
+str 6 0 2;
+	mov 0 0; incSP gen
+mov 2 1;
+sub 6 6 2;
+blt 5 6 #endCheck3;
+mov 1 66;
+hlt 1;
+#endCheck3: mov 0 0;
+	mov 0 0; print expr gen
+lod 1 6 1;
+ptn 1;
+	mov 0 0; incSP gen
+mov 2 1;
+add 6 6 2;
+blt 5 6 #endCheck4;
+mov 1 66;
+hlt 1;
+#endCheck4: mov 0 0;
+	mov 0 0; incSP gen
+mov 2 1;
+add 6 6 2;
+blt 5 6 #endCheck5;
+mov 1 66;
+hlt 1;
+#endCheck5: mov 0 0;
+jmp 0 #loop1;
+#loopExit1: mov 0 0;
+	mov 0 0; incSP gen
+mov 2 1;
+add 6 6 2;
+blt 5 6 #endCheck6;
+mov 1 66;
+hlt 1;
+#endCheck6: mov 0 0;
+hlt 0;
